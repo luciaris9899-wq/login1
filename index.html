@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="wrapper">
+        <form onsubmit="return checkCredentials(event)">
+            <h1>Login</h1>
+<div class="input-box">
+            <label for="username"></label>
+            <input id="username" type="text" name="username" placeholder="Username" required>
+            </div>
+            <div class="input-box">
+                <label for="password"></label>
+                <input id="password" type="password" name="password" placeholder="Password" required>
+            </div>
+            <div class="remember-forgot">   
+                <label>      
+                   <input type="checkbox" checked="checked" name="remember">Remember Me
+                   </label>
+                   <a href="index2.html" target="_self">Forgot Password?</a>
+            </div>
+                <button type="submit" class="btn"><h2>Login</h2>
+                </button>
+                <div class="register-link">
+                    <p>Not a member?
+                    <a href="index2.html" target="_self">Register</a></p>
+                </div>
+            </div>
+        </form>
+<script>
+function checkCredentials(event) {
+    event.preventDefault();
+    
+    const username = document.getElementById('username').value;
+    const password = document.getElementById('password').value;
+    
+    // You can add more users here
+    if (username === 'admin' && password === 'password123') {
+        window.location.href = 'index2.html';
+    } else if (username === 'user' && password === '1234') {
+        window.location.href = 'index2.html';
+    } else if (username === 'john' && password === 'doe123') {
+        window.location.href = 'index2.html';
+    } else if (username === 'test' && password === 'test123') {
+        window.location.href = 'index2.html';
+    } else {
+        alert('Invalid username or password');
+    }
+    
+    return false;
+}
+</script>
+    </div>
+</body>
